@@ -1,19 +1,33 @@
 # AI Resume Screener & Matcher
+An NLP and Machine Learning-based project that analyzes resumes and ranks them according to their similarity with a given job description. The project helps simplify the initial resume screening process by identifying the most relevant resumes for specific job roles.
 
 ## Project Overview
-AI Resume Screener & Matcher is a Python-based project that ranks resumes according to their similarity with a given job description using Natural Language Processing (NLP) and Machine Learning techniques.
+Recruitment teams often receive a large number of resumes for a single job opening. Manually reviewing every resume can be time-consuming.
+This project uses Natural Language Processing (NLP) and text similarity techniques to compare resume content with job descriptions and rank resumes based on their relevance.
+The project uses a resume dataset containing multiple professional categories and tests matching performance across different job roles.
 
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- NLTK
-- Scikit-learn
-- TF-IDF Vectorization
-- Cosine Similarity
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+## Tools and Technologies
+* Language: Python 3
+* Data Manipulation & Analysis: Pandas, NumPy
+* Natural Language Processing: Text Cleaning and Preprocessing
+* Feature Extraction: TF-IDF Vectorization
+* Similarity Measurement: Cosine Similarity
+* Data Visualization: Matplotlib, Seaborn
+* Environment: Jupyter Notebook (Anaconda)
+
+## Key Questions Explored
+-How can resume text be cleaned and preprocessed for analysis?
+-How can resumes be converted into numerical features using TF-IDF?
+-How can cosine similarity measure the relevance between resumes and job descriptions?
+-Which resumes have the highest similarity scores for a given job role?
+-How does the resume matching system perform across different job descriptions?
+
+## Key Findings & Project Outcomes
+* Resume Matching: Implemented a content-based matching approach to compare resumes with job descriptions.
+* Resume Ranking: Ranked resumes based on their calculated similarity scores.
+* Duplicate Handling: Identified and removed duplicate resume records to avoid repeated entries in matching results.
+* Job Role Testing: Tested the matching system using Python Developer, Data Analyst, and Web Developer job descriptions.
+* Visualization: Created charts to compare the highest matching scores across different job roles.
 
 ## Project Workflow
 1. Collect and load resume dataset.
@@ -36,8 +50,17 @@ The matching score represents text similarity between a resume and a job descrip
 ## Dataset
 The project uses a resume dataset for experimentation. The original CSV dataset is not included in this public repository to protect personal information.
 
-## Author
-Dhakshitha
+## Project Structure
+* resume_screening.ipynb — Complete Jupyter Notebook containing data exploration, text preprocessing, TF-IDF vectorization, cosine similarity, resume ranking, and visualizations.
+* README.md — Project documentation.
+
+## How to Run Locally
+1. Clone or download this repository.
+2. Open the resume_screening.ipynb file using Jupyter Notebook or JupyterLab.
+3. Install the required Python libraries if they are not already installed.
+4. Place the permitted resume dataset in the project directory.
+5. Update the dataset filename in the notebook if necessary.
+6. Run all notebook cells sequentially using Cell → Run All.
 
 ## Project Status
 Completed – Initial Prototype
